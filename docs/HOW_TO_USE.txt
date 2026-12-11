@@ -1,0 +1,5 @@
+MantOS AutoFrame - How to Use
+
+1. Choose Input and Output folders.
+2. Set canvas Width, Height, BG color.
+3. Click Center Images.
